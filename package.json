@@ -1,0 +1,15 @@
+{
+  "name": "futures-trading-analyzer",
+  "version": "1.0.0",
+  "description": "Professional Futures Trading Analysis System — Technical Analysis, Market Structure, Risk Management",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "analyze": "node index.js --symbol BTCUSDT",
+    "analyze:es": "node index.js --symbol ES",
+    "analyze:nq": "node index.js --symbol NQ"
+  },
+  "keywords": ["trading", "futures", "technical-analysis", "quantitative"],
+  "license": "MIT"
+}
